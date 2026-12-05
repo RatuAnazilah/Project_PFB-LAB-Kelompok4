@@ -1,0 +1,207 @@
+/* punya zahid css*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 64px;
+    padding: 0 5%;
+}
+.logo a {
+    color: #990900;
+    font-size: 22px;
+    font-weight: bold;
+    text-decoration: none;
+}
+.nav-links {
+    position: absolute;
+    left: 50%;
+    display: flex;
+    gap: 30px;
+    transform: translateX(-50%);
+}
+.nav-links a, .nav-account a {
+    color: #252525;
+    font-weight: bold;
+    text-decoration: none;
+}
+.nav-account {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+.nav-current a {
+    border-bottom: 1px solid #555;
+}
+.nav-register a {
+    padding: 10px 16px;
+    background-color: #990900;
+    color: white;
+}
+.banner-one, .banner-two, .banner-three, .banner-four, .banner-five {
+    position: relative;
+    height: 400px;
+    padding: 120px 7%;
+    overflow: hidden;
+}
+.banner-one img, .banner-two img, .banner-three img, .banner-four img, .banner-five img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(55%);
+}
+.banner-content {
+    position: relative;
+    z-index: 1;
+    color: white;
+}
+.banner-one p, .banner-two p, .banner-three p, .banner-four p, .banner-five p {
+    margin-bottom: 16px;
+}
+.banner-one h1, .banner-two h1, .banner-three h1, .banner-four h1, .banner-five h1 {
+    margin-bottom: 25px;
+    font-size: 38px;
+}
+.banner-one a, .banner-two a, .banner-three a, .banner-four a, .banner-five a {
+    display: inline-block;
+    padding: 14px 30px;
+    background-color: black;
+    color: white;
+    text-decoration: none;
+}
+.login-page, .register-page {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+.login-box, .register-box {
+    flex: 1;
+    width: 318px;
+    margin: 0 auto;
+    padding-top: 76px;
+}
+.login-box h1, .register-box h1 {
+    margin-bottom: 36px;
+    text-align: center;
+}
+.field label {
+    display: block;
+    margin-bottom: 10px;
+}
+.field input {
+    width: 100%;
+    height: 38px;
+    margin-bottom: 23px;
+    padding: 8px;
+    border: 1px solid #ddd;
+}
+.remember-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 23px;
+}
+.login-box button, .register-box button, .filter-box button {
+    border: 0;
+    background-color: #990900;
+    color: white;
+}
+.login-box button, .register-box button {
+    width: 100%;
+    height: 37px;
+}
+.form-link {
+    display: block;
+    margin-top: 19px;
+    color: #8290a0;
+    text-align: center;
+}
+.form-link a {
+    color: #8290a0;
+    text-decoration: none;
+}
+footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 88px;
+    border-top: 1px solid #e5e5e5;
+    color: #8290a0;
+}
+.filter-box {
+    height: 130px;
+    padding: 28px 5%;
+    background-color: #f8f8f8;
+}
+.filter-box form {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+.filter-box input, .filter-box select {
+    height: 34px;
+    padding: 0 20px;
+    border: 1px solid #dedede;
+    border-radius: 20px;
+}
+.filter-box input {
+    width: 276px;
+}
+.filter-box select {
+    width: 220px;
+}
+.filter-box button {
+    width: 98px;
+    height: 34px;
+    border-radius: 20px;
+}
+.filter-box p {
+    position: absolute;
+    margin-top: 76px;
+    color: #8290a0;
+}
+.product-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 30px 0;
+    padding: 44px 5% 75px;
+}
+.product-list a {
+    width: 23%;
+    color: #263746;
+    text-decoration: none;
+}
+.product-image {
+    height: 270px;
+    margin-bottom: 14px;
+    border: 1px solid #e5e5e5;
+    background-color: #fafafa;
+    overflow: hidden;
+}
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.product-card h3 {
+    margin-bottom: 5px;
+    color: #607080;
+}
+.product-card p {
+    margin-bottom: 12px;
+}
+.product-card strong {
+    display: block;
+}
