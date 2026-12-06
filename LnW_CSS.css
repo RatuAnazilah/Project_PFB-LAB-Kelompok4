@@ -1,58 +1,77 @@
-/* punya zahid css*/
-
-* {
+/* punya zahid css (home) */
+*{
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
-body {
+
+body{
     font-family: Arial, Helvetica, sans-serif;
+    overflow-y: scroll;
 }
-nav {
+
+nav{
     display: flex;
     justify-content: space-between;
     align-items: center;
-    height: 64px;
+    height: 50px;
     padding: 0 5%;
+    border-bottom: 1px solid #eeeeee;
 }
-.logo a {
+
+nav p{
     color: #990900;
-    font-size: 22px;
+    font-size: 18px;
     font-weight: bold;
-    text-decoration: none;
 }
-.nav-links {
+
+#nav-links{
     position: absolute;
     left: 50%;
     display: flex;
-    gap: 30px;
+    gap: 24px;
     transform: translateX(-50%);
 }
-.nav-links a, .nav-account a {
+
+#nav-links a{
     color: #252525;
+    font-size: 11px;
     font-weight: bold;
     text-decoration: none;
 }
-.nav-account {
+
+.nav-account a{
+    color: #252525;
+    font-size: 11px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.nav-account{
     display: flex;
     align-items: center;
-    gap: 25px;
+    gap: 20px;
 }
-.nav-current a {
+
+.nav-current{
     border-bottom: 1px solid #555;
 }
-.nav-register a {
-    padding: 10px 16px;
+
+.nav-account .nav-register{
+    padding: 8px 12px;
     background-color: #990900;
     color: white;
 }
-.banner-one, .banner-two, .banner-three, .banner-four, .banner-five {
+
+.banner-content{
     position: relative;
+    width: 100%;
     height: 400px;
-    padding: 120px 7%;
+    padding: 120px 6%;
     overflow: hidden;
 }
-.banner-one img, .banner-two img, .banner-three img, .banner-four img, .banner-five img {
+
+.banner-content .product-image{
     position: absolute;
     top: 0;
     left: 0;
@@ -61,77 +80,30 @@ nav {
     object-fit: cover;
     filter: brightness(55%);
 }
-.banner-content {
+
+.banner-content p{
     position: relative;
-    z-index: 1;
     color: white;
-}
-.banner-one p, .banner-two p, .banner-three p, .banner-four p, .banner-five p {
     margin-bottom: 16px;
 }
-.banner-one h1, .banner-two h1, .banner-three h1, .banner-four h1, .banner-five h1 {
+
+.banner-content h1{
+    position: relative;
+    color: white;
     margin-bottom: 25px;
     font-size: 38px;
 }
-.banner-one a, .banner-two a, .banner-three a, .banner-four a, .banner-five a {
+
+.banner-content a{
+    position: relative;
     display: inline-block;
     padding: 14px 30px;
     background-color: black;
     color: white;
     text-decoration: none;
 }
-.login-page, .register-page {
-    display: flex;
-    flex-direction: column;
-    min-height: 100vh;
-}
-.login-box, .register-box {
-    flex: 1;
-    width: 318px;
-    margin: 0 auto;
-    padding-top: 76px;
-}
-.login-box h1, .register-box h1 {
-    margin-bottom: 36px;
-    text-align: center;
-}
-.field label {
-    display: block;
-    margin-bottom: 10px;
-}
-.field input {
-    width: 100%;
-    height: 38px;
-    margin-bottom: 23px;
-    padding: 8px;
-    border: 1px solid #ddd;
-}
-.remember-row {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    margin-bottom: 23px;
-}
-.login-box button, .register-box button, .filter-box button {
-    border: 0;
-    background-color: #990900;
-    color: white;
-}
-.login-box button, .register-box button {
-    width: 100%;
-    height: 37px;
-}
-.form-link {
-    display: block;
-    margin-top: 19px;
-    color: #8290a0;
-    text-align: center;
-}
-.form-link a {
-    color: #8290a0;
-    text-decoration: none;
-}
-footer {
+
+footer{
     display: flex;
     justify-content: center;
     align-items: center;
@@ -139,69 +111,456 @@ footer {
     border-top: 1px solid #e5e5e5;
     color: #8290a0;
 }
-.filter-box {
-    height: 130px;
-    padding: 28px 5%;
-    background-color: #f8f8f8;
+
+/* ini punya zahid (product-catalog) */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
-.filter-box form {
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 50px;
+    padding: 0 5%;
+    border-bottom: 1px solid #eeeeee;
+}
+
+nav p{
+    color: #990900;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+#nav-links{
+    position: absolute;
+    left: 50%;
+    display: flex;
+    gap: 24px;
+    transform: translateX(-50%);
+}
+
+#nav-links a{
+    color: #252525;
+    font-size: 11px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.nav-account a{
+    color: #252525;
+    font-size: 11px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.nav-account{
     display: flex;
     align-items: center;
-    gap: 14px;
+    gap: 20px;
 }
-.filter-box input, .filter-box select {
-    height: 34px;
-    padding: 0 20px;
+
+.nav-current{
+    border-bottom: 1px solid #555;
+}
+
+.nav-account .nav-register{
+    padding: 8px 12px;
+    background-color: #990900;
+    color: white;
+}
+
+.catalog-filter{
+    position: relative;
+    height: 97px;
+    padding: 21px 5%;
+    background-color: #f8f8f8;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.catalog-filter form{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.catalog-filter input{
+    height: 26px;
+    padding: 0 14px;
     border: 1px solid #dedede;
-    border-radius: 20px;
+    border-radius: 16px;
+    background-color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 10px;
 }
-.filter-box input {
-    width: 276px;
+
+.catalog-filter select{
+    height: 26px;
+    padding: 0 14px;
+    border: 1px solid #dedede;
+    border-radius: 16px;
+    background-color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 10px;
 }
-.filter-box select {
-    width: 220px;
+
+.catalog-filter input{
+    width: 213px;
 }
-.filter-box button {
-    width: 98px;
-    height: 34px;
-    border-radius: 20px;
+
+.catalog-filter select{
+    width: 168px;
 }
-.filter-box p {
+
+#sort{
+    width: 117px;
+}
+
+.catalog-filter button{
+    width: 75px;
+    height: 25px;
+    border: 0;
+    border-radius: 16px;
+    background-color: #990900;
+    color: white;
+    font-size: 10px;
+}
+
+.catalog-filter p{
     position: absolute;
-    margin-top: 76px;
+    top: 60px;
+    left: 5%;
     color: #8290a0;
+    font-size: 10px;
 }
-.product-list {
+
+#card-container{
     display: flex;
     flex-wrap: wrap;
     justify-content: space-between;
-    gap: 30px 0;
-    padding: 44px 5% 75px;
+    gap: 25px 0;
+    padding: 34px 4% 72px 5%;
 }
-.product-list a {
-    width: 23%;
+
+.product-content{
+    width: 23.3%;
     color: #263746;
+}
+
+.product-content .product-image{
+    display: block;
+    width: 100%;
+    height: 213px;
+    margin-bottom: 12px;
+    border: 1px solid #e5e5e5;
+    background-color: white;
+    overflow: hidden;
+    object-fit: cover;
+    object-position: 75% center;
+}
+
+.product-content h3{
+    margin-bottom: 10px;
+    color: #607080;
+    font-size: 9px;
+}
+
+.product-content p{
+    height: 30px;
+    margin-bottom: 7px;
+    font-size: 10px;
+    line-height: 15px;
+}
+
+.product-content strong{
+    display: block;
+    font-size: 11px;
+}
+
+footer{
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 66px;
+    padding-top: 24px;
+    border-top: 1px solid #e5e5e5;
+    color: #8290a0;
+    font-size: 10px;
+}
+
+/* ini punya zahid (login) */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 50px;
+    padding: 0 5%;
+    border-bottom: 1px solid #eeeeee;
+}
+
+nav p{
+    color: #990900;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+#nav-links{
+    position: absolute;
+    left: 50%;
+    display: flex;
+    gap: 24px;
+    transform: translateX(-50%);
+}
+
+#nav-links a{
+    color: #252525;
+    font-size: 11px;
+    font-weight: bold;
     text-decoration: none;
 }
-.product-image {
-    height: 270px;
-    margin-bottom: 14px;
-    border: 1px solid #e5e5e5;
-    background-color: #fafafa;
-    overflow: hidden;
+
+.nav-account a{
+    color: #252525;
+    font-size: 11px;
+    font-weight: bold;
+    text-decoration: none;
 }
-.product-image img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
+
+.nav-account{
+    display: flex;
+    align-items: center;
+    gap: 20px;
 }
-.product-card h3 {
-    margin-bottom: 5px;
-    color: #607080;
+
+.nav-current{
+    border-bottom: 1px solid #555;
 }
-.product-card p {
-    margin-bottom: 12px;
+
+.nav-account .nav-register{
+    padding: 8px 12px;
+    background-color: #990900;
+    color: white;
 }
-.product-card strong {
+
+#form-section{
+    height: 383px;
+}
+
+.login-form{
+    width: 172px;
+    margin: 0 auto;
+    padding-top: 61px;
+}
+
+.login-form h2{
+    margin-bottom: 25px;
+    text-align: center;
+    font-size: 18px;
+}
+
+.form-group label{
     display: block;
+    margin-bottom: 7px;
+    font-size: 11px;
 }
+
+.form-group input{
+    width: 100%;
+    height: 29px;
+    margin-bottom: 18px;
+    padding: 6px;
+    border: 1px solid #ddd;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 11px;
+}
+
+.checkbox-group{
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 17px;
+    font-size: 11px;
+}
+
+.login-form button{
+    width: 100%;
+    height: 28px;
+    border: 0;
+    background-color: #990900;
+    color: white;
+    font-size: 10px;
+    font-weight: bold;
+}
+
+.form-link{
+    display: block;
+    margin-top: 14px;
+    color: #8290a0;
+    text-align: center;
+    font-size: 11px;
+}
+
+.form-link a{
+    color: #8290a0;
+    text-decoration: none;
+}
+
+footer{
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 66px;
+    padding-top: 24px;
+    border-top: 1px solid #e5e5e5;
+    color: #8290a0;
+    font-size: 10px;
+}
+
+/* ini punya zahid (register) */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 50px;
+    padding: 0 5%;
+    border-bottom: 1px solid #eeeeee;
+}
+
+nav p{
+    color: #990900;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+#nav-links{
+    position: absolute;
+    left: 50%;
+    display: flex;
+    gap: 24px;
+    transform: translateX(-50%);
+}
+
+#nav-links a{
+    color: #252525;
+    font-size: 11px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.nav-account a{
+    color: #252525;
+    font-size: 11px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.nav-account{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav-current{
+    border-bottom: 1px solid #555;
+}
+
+.nav-account .nav-register{
+    padding: 8px 12px;
+    background-color: #990900;
+    color: white;
+}
+
+#form-section{
+    height: 497px;
+}
+
+.register-form{
+    width: 245px;
+    margin: 0 auto;
+    padding-top: 64px;
+}
+
+.register-form h2{
+    margin-bottom: 26px;
+    text-align: center;
+    font-size: 18px;
+}
+
+.form-group label{
+    display: block;
+    margin-bottom: 7px;
+    font-size: 11px;
+}
+
+.form-group input{
+    width: 100%;
+    height: 30px;
+    margin-bottom: 18px;
+    padding: 6px;
+    border: 1px solid #ddd;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 11px;
+}
+
+.register-form button{
+    width: 100%;
+    height: 29px;
+    margin-top: 0;
+    border: 0;
+    background-color: #990900;
+    color: white;
+    font-size: 10px;
+    font-weight: bold;
+}
+
+.form-link{
+    display: block;
+    margin-top: 13px;
+    color: #8290a0;
+    text-align: center;
+    font-size: 11px;
+}
+
+.form-link a{
+    color: #8290a0;
+    text-decoration: none;
+}
+
+footer{
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 66px;
+    padding-top: 24px;
+    border-top: 1px solid #e5e5e5;
+    color: #8290a0;
+    font-size: 10px;
+}
+
