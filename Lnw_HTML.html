@@ -291,5 +291,250 @@
 </html>
 
 
+<!-- punya naila (cart html)-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>L&amp;W | Shopping Cart</title>
+    <link rel="stylesheet" href="cart.css">
+</head>
+<body>
+    <nav>
+        <p>L&amp;W</p>
+        <div id="nav-links">
+            <a href="home.html">HOME</a>
+            <a href="product-catalog.html">CATALOG</a>
+            <a href="history.html">HISTORY</a>
+        </div>
+        <div class="nav-account">
+            <a class="nav-cart nav-current" href="cart.html">&#128722;</a>
+            <a class="nav-logout" href="home.html">LOGOUT</a>
+        </div>
+    </nav>
+
+    <main>
+        <h1>Shopping Cart</h1>
+
+        <section class="empty-box" id="cart-kosong">
+            <p>Your cart is empty.</p>
+            <a href="product-catalog.html" class="btn btn-inline">CONTINUE SHOPPING</a>
+        </section>
+
+        <div class="cart-layout" id="cart-isi" style="display: none;">
+            <table class="cart-table">
+                <thead>
+                    <tr>
+                        <th><input type="checkbox" id="cek-semua" checked onclick="pilihSemua()"></th>
+                        <th colspan="2">Product</th>
+                        <th>Price</th>
+                        <th>Quantity</th>
+                        <th class="col-right">Subtotal</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="cart-row">
+                        <td>
+                            <input type="checkbox" class="cek" checked onclick="aturCekSemua(); hitungTotal()">
+                            <input type="hidden" class="harga-satuan" value="1970000">
+                        </td>
+                        <td><img class="cart-product-image" src="asset/product-catalog 8.jpg" alt="Giorgio Armani Stronger With You Powerfully EDP 100 ml"></td>
+                        <td>
+                            <p class="item-brand">GIORGIO ARMANI</p>
+                            <p class="item-name">Giorgio Armani Stronger With You Powerfully EDP 100 ml</p>
+                            <a href="#" class="remove" onclick="hapusItem(0); return false;">Remove</a>
+                        </td>
+                        <td>Rp 1.970.000</td>
+                        <td><input type="number" class="qty" value="1" min="1" max="10" onchange="ubahQty(0)"></td>
 
 
+
+<!-- punya naila (checkout html)-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>L&amp;W | Checkout</title>
+    <link rel="stylesheet" href="checkout.css">
+</head>
+<body>
+    <nav>
+        <p>L&amp;W</p>
+        <div id="nav-links">
+            <a href="home.html">HOME</a>
+            <a href="product-catalog.html">CATALOG</a>
+            <a href="history.html">HISTORY</a>
+        </div>
+        <div class="nav-account">
+            <a class="nav-cart" href="cart.html">&#128722;</a>
+            <a class="nav-logout" href="home.html">LOGOUT</a>
+        </div>
+    </nav>
+
+    <main>
+        <h1>Checkout</h1>
+
+        <div class="checkout-layout">
+            <section class="shipping-box">
+                <h2>Shipping Details</h2>
+                <form id="checkout-form" action="history.html" method="get">
+                    <label for="alamat">Full Mailing Address</label>
+                    <textarea id="alamat" name="alamat" placeholder="Enter your full shipping address..."></textarea>
+                    <p id="error-message"></p>
+                    <button type="submit">PLACE ORDER</button>
+                </form>
+            </section>
+
+            <aside class="order-summary">
+                <h2>Order Summary</h2>
+
+                <div class="order-item">
+                    <div>
+                        <p class="item-brand">GIORGIO ARMANI</p>
+                        <p class="item-name">Giorgio Armani Stronger With You Powerfully EDP 100 ml</p>
+                        <p class="item-qty">x1</p>
+                    </div>
+                    <p class="item-price">Rp 1.970.000</p>
+                </div>
+
+                <div class="order-item">
+                    <div>
+                        <p class="item-brand">KHADLAJ</p>
+                        <p class="item-name">Khadlaj Island Dreams Extrait de Parfum 100 ml</p>
+                        <p class="item-qty">x3</p>
+                    </div>
+                    <p class="item-price">Rp 1.290.000</p>
+                </div>
+
+                <p class="grand-label">Grand Total</p>
+                <p class="summary-total">Rp 3.260.000</p>
+                <a href="cart.html" class="back-link">&larr; BACK TO CART</a>
+            </aside>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 L&amp;W Luxury &amp; Woods. All Rights Reserved.</p>
+    </footer>
+
+    <script src="checkout.js"></script>
+</body>
+</html>
+                        
+
+<!-- punya naila (history html)-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>L&amp;W | Transaction History</title>
+    <link rel="stylesheet" href="history.css">
+</head>
+<body>
+    <nav>
+        <p>L&amp;W</p>
+        <div id="nav-links">
+            <a href="home.html">HOME</a>
+            <a href="product-catalog.html">CATALOG</a>
+            <a class="nav-current" href="history.html">HISTORY</a>
+        </div>
+        <div class="nav-account">
+            <a class="nav-cart" href="cart.html">&#128722;</a>
+            <a class="nav-logout" href="home.html">LOGOUT</a>
+        </div>
+    </nav>
+
+    <main>
+        <h1>Transaction History</h1>
+
+        <section class="empty-box" id="history-kosong">
+            <p>You have no transactions yet.</p>
+        </section>
+
+        <div id="history-isi" style="display: none;">
+            <article class="transaction-card">
+                <div class="transaction-top">
+                    <div>
+                        <p class="label">Transaction Date</p>
+                        <p class="value">29 April 2026, 10:06</p>
+                    </div>
+                    <div>
+                        <p class="label">Total Amount</p>
+                        <p class="value price">Rp 3.740.000</p>
+                    </div>
+                    <div class="right">
+                        <p class="label">Trx ID</p>
+                        <p class="value">#3</p>
+                    </div>
+                </div>
+
+                <div class="transaction-address">
+                    <h3>Delivery Address:</h3>
+                    <p>A way to my home</p>
+                </div>
+
+                <div class="transaction-item">
+                    <img src="asset/product catalog 6.jpeg" alt="Yves Saint Laurent MYSLF Gift Set EDP 100 ml + 10 ml">
+                    <div class="item-info">
+                        <p class="item-brand">YVES SAINT LAURENT</p>
+                        <p class="item-name">Yves Saint Laurent MYSLF Gift Set EDP 100 ml + 10 ml</p>
+                    </div>
+                    <p class="item-qty">x1</p>
+                    <p class="item-subtotal">Rp 2.450.000</p>
+                </div>
+
+                <div class="transaction-item">
+                    <img src="asset/product-catalog 1.jpg" alt="Khadlaj Island Dreams Extrait de Parfum 100 ml">
+                    <div class="item-info">
+                        <p class="item-brand">KHADLAJ</p>
+                        <p class="item-name">Khadlaj Island Dreams Extrait de Parfum 100 ml</p>
+                    </div>
+                    <p class="item-qty">x3</p>
+                    <p class="item-subtotal">Rp 1.290.000</p>
+                </div>
+            </article>
+
+            <article class="transaction-card">
+                <div class="transaction-top">
+                    <div>
+                        <p class="label">Transaction Date</p>
+                        <p class="value">12 April 2026, 14:30</p>
+                    </div>
+                    <div>
+                        <p class="label">Total Amount</p>
+                        <p class="value price">Rp 1.970.000</p>
+                    </div>
+                    <div class="right">
+                        <p class="label">Trx ID</p>
+                        <p class="value">#2</p>
+                    </div>
+                </div>
+
+                <div class="transaction-address">
+                    <h3>Delivery Address:</h3>
+                    <p>Jl. Contoh No. 12, Jakarta Barat</p>
+                </div>
+
+                <div class="transaction-item">
+                    <img src="asset/product-catalog 8.jpg" alt="Giorgio Armani Stronger With You Powerfully EDP 100 ml">
+                    <div class="item-info">
+                        <p class="item-brand">GIORGIO ARMANI</p>
+                        <p class="item-name">Giorgio Armani Stronger With You Powerfully EDP 100 ml</p>
+                    </div>
+                    <p class="item-qty">x1</p>
+                    <p class="item-subtotal">Rp 1.970.000</p>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 L&amp;W Luxury &amp; Woods. All Rights Reserved.</p>
+    </footer>
+
+    <script src="history.js"></script>
+</body>
+</html>
