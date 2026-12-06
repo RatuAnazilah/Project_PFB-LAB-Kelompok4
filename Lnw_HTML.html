@@ -4,146 +4,45 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>L&amp;W | Login</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-    <div class="login-page">
-        <nav>
-            <div class="logo">
-                <a href="home.html">L&amp;W</a>
-            </div>
-            <div class="nav-links">
-                <a href="home.html">HOME</a>
-                <a href="product-catalog.html">CATALOG</a>
-            </div>
-            <div class="nav-account">
-                <div class="nav-current">
-                    <a href="login.html">LOGIN</a>
-                </div>
-                <div class="nav-register">
-                    <a href="register.html">REGISTER</a>
-                </div>
-            </div>
-        </nav>
-    
-        <main>
-            <div class="login-box">
-                <h1>Login</h1>
-                <form action="#" method="post">
-                    <div class="field">
-                        <label for="login-email">Email</label>
-                        <input type="email" id="login-email" name="email" required>
-                    </div>
-    
-                    <div class="field">
-                        <label for="login-password">Password</label>
-                        <input type="password" id="login-password" name="password" required>
-                    </div>
-    
-                    <div class="remember-row">
-                        <input type="checkbox" id="remember" name="remember">
-                        <label for="remember">Remember Me</label>
-                    </div>
-                    <button type="submit">LOGIN</button>
-                </form>
-                <div class="form-link">
-                    <a href="register.html">Register a new account.</a>
-                </div>
-            </div>
-        </main>
-    
-        <footer>
-            <p>&copy; 2026 L&amp;W Luxury &amp; Woods. All Rights Reserved.</p>
-        </footer>
-    </div>
-</body>
-</html>
-
-<!--punya zahid (home)-->
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>L&amp;W | Home</title>
-    <link rel="stylesheet" href="style.css">
+    <title>L&amp;W Login</title>
+    <link rel="stylesheet" href="login.css">
 </head>
 <body>
     <nav>
-        <div class="logo">
-            <a href="home.html">L&amp;W</a>
-        </div>
-        <div class="nav-links">
-            <div class="nav-current">
-                <a href="home.html">HOME</a>
-            </div>
+        <p>L&amp;W</p>
+        <div id="nav-links">
+            <a href="home.html">HOME</a>
             <a href="product-catalog.html">CATALOG</a>
         </div>
         <div class="nav-account">
-            <a href="login.html">LOGIN</a>
-            <div class="nav-register">
-                <a href="register.html">REGISTER</a>
-            </div>
+            <a class="nav-current" href="login.html">LOGIN</a>
+            <a class="nav-register" href="register.html">REGISTER</a>
         </div>
     </nav>
 
-    <main>
-        <section>
-            <div class="banner-one">
-                <img src="asset/photo-1.jpeg" alt="Luxury perfume bottle in warm light">
-                <div class="banner-content">
-                    <p>NICHE FRAGRANCES COLLECTION</p>
-                    <h1>New Arrival This Spring</h1>
-                    <a href="product-catalog.html">SHOP NOW</a>
-                </div>
-            </div>
-        </section>
+    <section id="form-section">
+        <form action="#" class="login-form">
+            <h2>Login</h2>
 
-        <section>
-            <div class="banner-two">
-                <img src="asset/photo-2.jpeg" alt="Perfume bottle with a golden glow">
-                <div class="banner-content">
-                    <p>PAYDAY HAUL</p>
-                    <h1>Save up to 79% &amp; 75K off</h1>
-                    <a href="product-catalog.html">SHOP NOW</a>
-                </div>
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
             </div>
-        </section>
 
-        <section>
-            <div class="banner-three">
-                <img src="asset/photo-3.jpeg" alt="Collection of luxury perfume bottles">
-                <div class="banner-content">
-                    <p>THE ART OF FRAGRANCE</p>
-                    <h1>Find a scent that feels like you.</h1>
-                    <a href="product-catalog.html">SHOP NOW</a>
-                </div>
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" required>
             </div>
-        </section>
 
-        <section>
-            <div class="banner-four">
-                <img src="asset/photo-1.jpeg" alt="Perfume bottle in warm light">
-                <div class="banner-content">
-                    <p>TIMELESS COLLECTION</p>
-                    <h1>Make every day memorable.</h1>
-                    <a href="product-catalog.html">SHOP NOW</a>
-                </div>
+            <div class="checkbox-group">
+                <input type="checkbox" id="remember" name="remember" value="yes">
+                <label for="remember">Remember me</label>
             </div>
-        </section>
 
-        <section>
-            <div class="banner-five">
-                <img src="asset/photo-3.jpeg" alt="Collection of luxury perfumes">
-                <div class="banner-content">
-                    <p>100% AUTHENTIC</p>
-                    <h1>Your signature fragrance awaits.</h1>
-                    <a href="product-catalog.html">SHOP NOW</a>
-                </div>
-            </div>
-        </section>
-    </main>
+            <button type="submit">LOGIN</button>
+            <p class="form-link">Don't have an account? <a href="register.html">Register here</a></p>
+        </form>
+    </section>
 
     <footer>
         <p>&copy; 2026 L&amp;W Luxury &amp; Woods. All Rights Reserved.</p>
@@ -151,72 +50,130 @@
 </body>
 </html>
 
+
+<!--punya zahid (home)-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>L&amp;W</title>
+    <link rel="stylesheet" href="home.css">
+</head>
+<body>
+    <nav>
+        <p>L&amp;W</p>
+        <div id="nav-links">
+            <a class="nav-current" href="home.html">HOME</a>
+            <a href="product-catalog.html">CATALOG</a>
+        </div>
+        <div class="nav-account">
+            <a href="login.html">LOGIN</a>
+            <a class="nav-register" href="register.html">REGISTER</a>
+        </div>
+    </nav>
+
+    <section id="banner-section">
+        <div class="banner-content">
+            <img class="product-image" src="asset/banner-content 1.jpeg" alt="Perfume bottle in warm light">
+            <p>NICHE FRAGRANCES COLLECTION</p>
+            <h1>New Arrival This Spring</h1>
+            <a href="product-catalog.html">SHOP NOW</a>
+        </div>
+
+        <div class="banner-content">
+            <img class="product-image" src="asset/banner-content 2.jpeg" alt="Golden perfume bottle">
+            <p>PAYDAY HAUL</p>
+            <h1>Save up to 79% &amp; 75K off</h1>
+            <a href="product-catalog.html">SHOP NOW</a>
+        </div>
+
+        <div class="banner-content">
+            <img class="product-image" src="asset/banner-content 3.jpeg" alt="Perfume collection on satin fabric">
+            <p>THE ART OF FRAGRANCE</p>
+            <h1>Find a scent that feels like you.</h1>
+            <a href="product-catalog.html">SHOP NOW</a>
+        </div>
+
+        <div class="banner-content">
+            <img class="product-image" src="asset/banner-content 4.jpg" alt="Perfume bottle in warm light">
+            <p>TIMELESS COLLECTION</p>
+            <h1>Make every day memorable.</h1>
+            <a href="product-catalog.html">SHOP NOW</a>
+        </div>
+
+        <div class="banner-content">
+            <img class="product-image" src="asset/banner-content 5.jpeg" alt="Perfume collection on satin fabric">
+            <p>100% AUTHENTIC</p>
+            <h1>Your signature fragrance awaits.</h1>
+            <a href="product-catalog.html">SHOP NOW</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 L&amp;W Luxury &amp; Woods. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
+
+
 <!--punya zahid (register)-->
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>L&amp;W | Register</title>
-    <link rel="stylesheet" href="style.css">
+    <title>L&amp;W Register</title>
+    <link rel="stylesheet" href="register.css">
 </head>
 <body>
-    <div class="register-page">
-        <nav>
-            <div class="logo">
-                <a href="home.html">L&amp;W</a>
+    <nav>
+        <p>L&amp;W</p>
+        <div id="nav-links">
+            <a href="home.html">HOME</a>
+            <a href="product-catalog.html">CATALOG</a>
+        </div>
+        <div class="nav-account">
+            <a href="login.html">LOGIN</a>
+            <a class="nav-register" href="register.html">REGISTER</a>
+        </div>
+    </nav>
+
+    <section id="form-section">
+        <form action="#" class="register-form">
+            <h2>Register</h2>
+
+            <div class="form-group">
+                <label for="username">Username</label>
+                <input type="text" id="username" name="username" minlength="5" maxlength="20" required>
             </div>
-            <div class="nav-links">
-                <a href="home.html">HOME</a>
-                <a href="product-catalog.html">CATALOG</a>
+
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
             </div>
-            
-            <div class="nav-account">
-                <a href="login.html">LOGIN</a>
-                <div class="nav-register nav-current">
-                    <a href="register.html">REGISTER</a>
-                </div>
+
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" minlength="8" required>
             </div>
-        </nav>
-    
-        <main>
-            <div class="register-box">
-                <h1>Register</h1>
-                <form action="#" method="post">
-                    <div class="field">
-                        <label for="register-username">Username</label>
-                        <input type="text" id="register-username" name="username" minlength="5" maxlength="20" required>
-                    </div>
-    
-                    <div class="field">
-                        <label for="register-email">Email</label>
-                        <input type="email" id="register-email" name="email" pattern=".+@gmail\.com" required>
-                    </div>
-    
-                    <div class="field">
-                        <label for="register-password">Password</label>
-                        <input type="password" id="register-password" name="password" minlength="8" required>
-                    </div>
-    
-                    <div class="field">
-                        <label for="register-confirm">Confirm Password</label>
-                        <input type="password" id="register-confirm" name="confirm-password" minlength="8" required>
-                    </div>
-    
-                    <button type="submit">REGISTER</button>
-                </form>
-                <div class="form-link">
-                    <p>Already have an account? <a href="login.html">Login here.</a></p>
-                </div>
+
+            <div class="form-group">
+                <label for="confirm-password">Confirm password</label>
+                <input type="password" id="confirm-password" name="confirm-password" minlength="8" required>
             </div>
-        </main>
-    
-        <footer>
-            <p>&copy; 2026 L&amp;W Luxury &amp; Woods. All Rights Reserved.</p>
-        </footer>
-    </div>
+
+            <button type="submit">REGISTER</button>
+            <p class="form-link">Already have an account? <a href="login.html">Login here</a></p>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 L&amp;W Luxury &amp; Woods. All Rights Reserved.</p>
+    </footer>
 </body>
 </html>
+
 
 <!--punya zahid (product-catalog)-->
 
@@ -226,41 +183,36 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>L&amp;W | Catalog</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="product-catalog.css">
 </head>
 <body>
     <nav>
-        <div class="logo">
-            <a href="home.html">L&amp;W</a>
-        </div>
-        <div class="nav-links">
+        <p>L&amp;W</p>
+        <div id="nav-links">
             <a href="home.html">HOME</a>
-            <div class="nav-current">
-                <a href="product-catalog.html">CATALOG</a>
-            </div>
+            <a class="nav-current" href="product-catalog.html">CATALOG</a>
         </div>
         <div class="nav-account">
             <a href="login.html">LOGIN</a>
-            <div class="nav-register">
-                <a href="register.html">REGISTER</a>
-            </div>
+            <a class="nav-register" href="register.html">REGISTER</a>
         </div>
     </nav>
 
     <main>
-        <div class="filter-box">
+        <div class="catalog-filter">
             <form action="product-catalog.html" method="get">
                 <input type="search" name="search" placeholder="Search" aria-label="Search catalog">
                 <select name="brand" aria-label="Select brand">
                     <option value="">All Brands</option>
-                    <option>Khadlaj</option>
-                    <option>Women'secret</option>
-                    <option>Maryaj</option>
-                    <option>Yves Saint Laurent</option>
-                    <option>Mauboussin</option>
-                    <option>Giorgio Armani</option>
+                    <option value="khadlaj">Khadlaj</option>
+                    <option value="womens-secret">Women'secret</option>
+                    <option value="maryaj">Maryaj</option>
+                    <option value="ysl">Yves Saint Laurent</option>
+                    <option value="mauboussin">Mauboussin</option>
+                    <option value="giorgio-armani">Giorgio Armani</option>
                 </select>
-                <select name="sort" aria-label="Sort catalog">
+
+                <select name="sort" id="sort" aria-label="Sort catalog">
                     <option value="newest">Newest First</option>
                     <option value="highest">Highest Price</option>
                     <option value="lowest">Lowest Price</option>
@@ -271,87 +223,62 @@
             </form>
         </div>
 
-        <div class="product-list">
-            <a href="#">
-                <div class="product-card">
-                    <div class="product-image">
-                        <img src="asset/photo-1.jpeg" alt="Khadlaj Island Dreams perfume">
-                    </div>
-                    <h3>KHADLAJ</h3>
-                    <p>Khadlaj Island Dreams Extrait de Parfum 100 ml</p>
-                    <strong>Rp 430.000</strong>
-                </div>
-            </a>
-            <a href="#">
-                <div class="product-card">
-                    <div class="product-image">
-                        <img src="asset/photo-2.jpeg" alt="Khadlaj Island perfume">
-                    </div>
-                    <h3>KHADLAJ</h3>
-                    <p>Khadlaj Island Extrait de Parfum 100 ml</p>
-                    <strong>Rp 430.000</strong>
-                </div>
-            </a>
-            <a href="#">
-                <div class="product-card">
-                    <div class="product-image">
-                        <img src="asset/photo-3.jpeg" alt="Khadlaj Aura Crisp Flower perfume">
-                    </div>
-                    <h3>KHADLAJ</h3>
-                    <p>Khadlaj Aura Crisp Flower EDP 100 ml</p>
-                    <strong>Rp 300.000</strong>
-                </div>
-            </a>
-            <a href="#">
-                <div class="product-card">
-                    <div class="product-image">
-                        <img src="asset/photo-3.jpeg" alt="Women'secret Intimate perfume">
-                    </div>
-                    <h3>WOMEN'SECRET</h3>
-                    <p>Women'secret Intimate EDP 100 ml Free Miniature 1ml + Vial 2 pcs</p>
-                    <strong>Rp 850.000</strong>
-                </div>
-            </a>
-            <a href="#">
-                <div class="product-card">
-                    <div class="product-image">
-                        <img src="asset/photo-1.jpeg" alt="Maryaj Red Force perfume">
-                    </div>
-                    <h3>MARYAJ</h3>
-                    <p>Maryaj Red Force 100 ml</p>
-                    <strong>Rp 420.000</strong>
-                </div>
-            </a>
-            <a href="#">
-                <div class="product-card">
-                    <div class="product-image">
-                        <img src="asset/photo-2.jpeg" alt="Yves Saint Laurent perfume set">
-                    </div>
-                    <h3>YVES SAINT LAURENT</h3>
-                    <p>Yves Saint Laurent MYSLF Gift Set EDP 100 ml + 10 ml</p>
-                    <strong>Rp 2.450.000</strong>
-                </div>
-            </a>
-            <a href="#">
-                <div class="product-card">
-                    <div class="product-image">
-                        <img src="asset/photo-3.jpeg" alt="Mauboussin Star Cherie perfume">
-                    </div>
-                    <h3>MAUBOUSSIN</h3>
-                    <p>Mauboussin Star Cherie EDP 90 ml + Free 20 ml Miniature</p>
-                    <strong>Rp 2.250.000</strong>
-                </div>
-            </a>
-            <a href="#">
-                <div class="product-card">
-                    <div class="product-image">
-                        <img src="asset/photo-1.jpeg" alt="Giorgio Armani Stronger With You perfume">
-                    </div>
-                    <h3>GIORGIO ARMANI</h3>
-                    <p>Giorgio Armani Stronger With You Powerfully EDP 100 ml</p>
-                    <strong>Rp 1.970.000</strong>
-                </div>
-            </a>
+        <div id="card-container">
+            <div class="product-content">
+                <img class="product-image" src="asset/product-catalog 1.jpg" alt="Perfume bottle in warm light">
+                <h3>KHADLAJ</h3>
+                <p>Khadlaj Island Dreams Extrait de Parfum 100 ml</p>
+                <strong>Rp 430.000</strong>
+            </div>
+            
+            <div class="product-content">
+                <img class="product-image" src="asset/product-catalog 2.jpeg" alt="Golden perfume bottle">
+                <h3>KHADLAJ</h3>
+                <p>Khadlaj Island Extrait de Parfum 100 ml</p>
+                <strong>Rp 430.000</strong>
+            </div>
+
+            <div class="product-content">
+                <img class="product-image" src="asset/product-catalog 3.jpeg" alt="Perfume collection on satin fabric">
+                <h3>KHADLAJ</h3>
+                <p>Khadlaj Aura Crisp Flower EDP 100 ml</p>
+                <strong>Rp 300.000</strong>
+            </div>
+
+            <div class="product-content">
+                <img class="product-image" src="asset/product-catalog 4.jpeg" alt="Perfume bottle in warm light">
+                <h3>WOMEN'SECRET</h3>
+                <p>Women'secret Intimate EDP 100 ml Free Miniature 1ml + Vial 2 pcs</p>
+                <strong>Rp 850.000</strong>
+            </div>
+
+            <div class="product-content">
+                <img class="product-image" src="asset/product-catalog 5.jpg" alt="Golden perfume bottle">
+                <h3>MARYAJ</h3>
+                <p>Maryaj Red Force 100 ml</p>
+                <strong>Rp 420.000</strong>
+            </div>
+
+            <div class="product-content">
+                <img class="product-image" src="asset/product catalog 6.jpeg" alt="Perfume collection on satin fabric">
+                <h3>YVES SAINT LAURENT</h3>
+                <p>Yves Saint Laurent MYSLF Gift Set EDP 100 ml + 10 ml</p>
+                <strong>Rp 2.450.000</strong>
+            </div>
+
+            <div class="product-content">
+                <img class="product-image" src="asset/product catalog 7.jpg" alt="Perfume bottle in warm light">
+                <h3>MAUBOUSSIN</h3>
+                <p>Mauboussin Star Cherie EDP 90 ml + Free 20 ml Miniature</p>
+                <strong>Rp 2.250.000</strong>
+            </div>
+
+            <div class="product-content">
+                <img class="product-image" src="asset/product-catalog 8.jpg" alt="Golden perfume bottle">
+                <h3>GIORGIO ARMANI</h3>
+                <p>Giorgio Armani Stronger With You Powerfully EDP 100 ml</p>
+                <strong>Rp 1.970.000</strong>
+            </div>
         </div>
     </main>
 
@@ -360,6 +287,7 @@
     </footer>
 </body>
 </html>
+
 
 
 
