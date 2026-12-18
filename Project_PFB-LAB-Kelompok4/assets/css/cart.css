@@ -1,0 +1,97 @@
+.cart-layout{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 50px;
+}
+
+.cart-table{
+    width: 58%;
+}
+
+.cart-table th,
+.cart-table td{
+    padding: 16px 12px;
+}
+
+.cart-table td{
+    font-weight: 600;
+    color: rgb(45, 45, 45);
+}
+
+.cart-table .col-right{
+    text-align: right;
+}
+
+.cart-product-image{
+    display: block;
+    width: 56px;
+    height: 56px;
+    object-fit: contain;
+    background-color: rgb(248, 248, 248);
+}
+
+.item-brand{
+    margin-bottom: 4px;
+    font-size: 10px;
+    font-weight: bold;
+    color: rgb(119, 119, 119);
+}
+
+.item-name{
+    margin-bottom: 12px;
+    font-size: 13px;
+    line-height: 20px;
+}
+
+.remove{
+    font-size: 11px;
+    font-weight: 400;
+    color: rgb(139, 0, 0);
+}
+
+.cek,
+#cek-semua{
+    width: 16px;
+    height: 16px;
+    accent-color: rgb(139, 0, 0);
+}
+
+.qty{
+    width: 64px;
+    height: 32px;
+    padding: 0 8px;
+    font-size: 13px;
+    border: 1px solid rgb(221, 221, 221);
+}
+
+.order-summary{
+    width: 36%;
+    padding: 30px;
+    background-color: rgb(248, 248, 248);
+    border: 1px solid rgb(230, 230, 230);
+}
+
+.order-summary h2{
+    margin-bottom: 24px;
+    font-size: 17px;
+    color: rgb(45, 45, 45);
+}
+
+.summary-total{
+    margin: 10px 0 22px;
+    padding-bottom: 22px;
+    font-size: 18px;
+    font-weight: bold;
+    color: rgb(139, 0, 0);
+    border-bottom: 1px solid rgb(200, 200, 200);
+}
+
+.order-summary .btn-primary{
+    width: 100%;
+}
+
+.order-summary .error-msg{
+    display: block;
+    margin-bottom: 12px;
+}
